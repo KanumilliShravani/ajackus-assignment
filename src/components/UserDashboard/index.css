@@ -1,0 +1,81 @@
+.user-list-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    list-style-type: none;
+    text-wrap: wrap;
+}
+.list-card{
+    display: flex;
+}
+table,th,td{
+    border: 1px solid gray;
+    
+}
+table{
+    width: 700px;
+}
+.filter-container{
+    display: flex;
+    align-items: center;
+}
+.user-dashboard-container{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-width: 100vw;
+    padding: 20px;
+}
+.search-container{
+    display: flex;
+    align-items: center;
+    width: 250px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+.search-box{
+    border: none;
+    outline: none;
+}
+.nav-link{
+    text-decoration: none;
+}
+.user-form-container{
+    display: flex;
+    flex-direction: column;
+}
+
+.form-heading{
+   font-size: 40px;
+   font-family: "Roboto";
+}
+
+.input-container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 20px;
+}
+
+.input-feild{
+  width: 250px; 
+  height: 30px;
+  border: 1px solid gray;
+  border-radius: 8px;
+  font-size: 20px;
+}
+.form-btn{
+    background-color: rgb(10, 18, 91);
+    color: #FFFFFF;
+    border: none;
+    font-size: 20px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.form-btns-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
